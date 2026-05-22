@@ -1,0 +1,9 @@
+# Netlify redirects — Service Présidentiel RESP
+# La règle `/tv` permet à un utilisateur d'ouvrir directement
+# https://<site>.netlify.app/tv  →  affichage plein écran Mode TV Cabinet
+# Le statut 200 (rewrite) préserve l'URL dans la barre d'adresse.
+
+/tv      /index.html?tv=1   200
+/tv/     /index.html?tv=1   200
+/cabinet /index.html?tv=1   200
+/live    /index.html?tv=1   200
